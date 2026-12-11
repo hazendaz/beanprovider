@@ -189,7 +189,7 @@ public class AnnotatedTypeBuilder<X> {
         if (fields.get(field) == null) {
             throw new IllegalArgumentException("field " + field + " not present on class " + getJavaClass());
         }
-		fields.get(field).remove(annotationType);
+        fields.get(field).remove(annotationType);
         return this;
     }
 
@@ -267,7 +267,7 @@ public class AnnotatedTypeBuilder<X> {
         if (methods.get(method) == null) {
             throw new IllegalArgumentException("Method " + method + " not present on class" + getJavaClass());
         }
-		methods.get(method).remove(annotationType);
+        methods.get(method).remove(annotationType);
         return this;
     }
 
@@ -509,8 +509,8 @@ public class AnnotatedTypeBuilder<X> {
             final Constructor<X> constructor = (Constructor<X>) parameter.getDeclaringCallable().getJavaMember();
             return removeFromConstructorParameter(constructor, parameter.getPosition(), annotationType);
         }
-		throw new IllegalArgumentException("Cannot remove from parameter " + parameter
-		        + " - cannot operate on member " + parameter.getDeclaringCallable().getJavaMember());
+        throw new IllegalArgumentException("Cannot remove from parameter " + parameter + " - cannot operate on member "
+                + parameter.getDeclaringCallable().getJavaMember());
     }
 
     /**
@@ -538,8 +538,8 @@ public class AnnotatedTypeBuilder<X> {
             final Constructor<X> constructor = (Constructor<X>) parameter.getDeclaringCallable().getJavaMember();
             return addToConstructorParameter(constructor, parameter.getPosition(), annotation);
         }
-		throw new IllegalArgumentException("Cannot remove from parameter " + parameter
-		        + " - cannot operate on member " + parameter.getDeclaringCallable().getJavaMember());
+        throw new IllegalArgumentException("Cannot remove from parameter " + parameter + " - cannot operate on member "
+                + parameter.getDeclaringCallable().getJavaMember());
     }
 
     /**
@@ -975,8 +975,8 @@ public class AnnotatedTypeBuilder<X> {
             final Constructor<X> constructor = (Constructor<X>) parameter.getDeclaringCallable().getJavaMember();
             return overrideConstructorParameterType(constructor, parameter.getPosition(), type);
         }
-		throw new IllegalArgumentException("Cannot remove from parameter " + parameter
-		        + " - cannot operate on member " + parameter.getDeclaringCallable().getJavaMember());
+        throw new IllegalArgumentException("Cannot remove from parameter " + parameter + " - cannot operate on member "
+                + parameter.getDeclaringCallable().getJavaMember());
     }
 
     /**
