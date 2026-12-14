@@ -28,7 +28,19 @@ class AnnotationBuilderTest {
      */
     @Deprecated
     static class DeprecatedType {
+
+        /**
+         * Instantiates a new deprecated type.
+         */
+        DeprecatedType() {
+        }
         // marker class
+    }
+
+    /**
+     * Instantiates a new annotation builder test.
+     */
+    AnnotationBuilderTest() {
     }
 
     /**

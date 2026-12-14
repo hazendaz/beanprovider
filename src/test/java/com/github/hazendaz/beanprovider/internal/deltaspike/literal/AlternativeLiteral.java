@@ -32,4 +32,10 @@ public class AlternativeLiteral extends AnnotationLiteral<Alternative> implement
 
     /** The Constant serialVersionUID. */
     private static final long serialVersionUID = -4865048799125718216L;
+
+    /**
+     * Instantiates a new alternative literal.
+     */
+    public AlternativeLiteral() {
+    }
 }

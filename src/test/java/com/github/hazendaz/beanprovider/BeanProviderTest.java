@@ -41,6 +41,12 @@ class BeanProviderTest {
     private DummyInjection dummyInjection;
 
     /**
+     * Instantiates a new bean provider test.
+     */
+    BeanProviderTest() {
+    }
+
+    /**
      * Inject fields empty map.
      */
     @Test

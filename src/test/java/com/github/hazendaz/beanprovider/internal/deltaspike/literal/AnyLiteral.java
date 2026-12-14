@@ -32,4 +32,10 @@ public class AnyLiteral extends AnnotationLiteral<Any> implements Any {
 
     /** The Constant serialVersionUID. */
     private static final long serialVersionUID = -8623640277155878657L;
+
+    /**
+     * Instantiates a new any literal.
+     */
+    public AnyLiteral() {
+    }
 }

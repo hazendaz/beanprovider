@@ -32,4 +32,10 @@ public class ApplicationScopedLiteral extends AnnotationLiteral<ApplicationScope
 
     /** The Constant serialVersionUID. */
     private static final long serialVersionUID = 6582580975876369665L;
+
+    /**
+     * Instantiates a new application scoped literal.
+     */
+    public ApplicationScopedLiteral() {
+    }
 }

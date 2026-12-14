@@ -66,6 +66,12 @@ import org.junit.jupiter.api.Test;
 class AnnotatedTypeBuilderTest {
 
     /**
+     * Instantiates a new annotated type builder test.
+     */
+    AnnotatedTypeBuilderTest() {
+    }
+
+    /**
      * Test type level annotation redefinition.
      */
     @Test
@@ -414,6 +420,12 @@ class AnnotatedTypeBuilderTest {
      * The Class FakeAnnotatedCallable.
      */
     private static final class FakeAnnotatedCallable implements AnnotatedCallable<Cat> {
+        /**
+         * Instantiates a new fake annotated callable.
+         */
+        private FakeAnnotatedCallable() {
+        }
+
         @Override
         public List<AnnotatedParameter<Cat>> getParameters() {
             return List.of();
@@ -473,6 +485,12 @@ class AnnotatedTypeBuilderTest {
      * The Class FakeAnnotatedParameter.
      */
     private static final class FakeAnnotatedParameter implements AnnotatedParameter<Cat> {
+        /**
+         * Instantiates a new fake annotated parameter.
+         */
+        private FakeAnnotatedParameter() {
+        }
+
         @Override
         public AnnotatedCallable<Cat> getDeclaringCallable() {
             return new FakeAnnotatedCallable();
